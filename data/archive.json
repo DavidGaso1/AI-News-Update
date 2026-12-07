@@ -1,6 +1,274 @@
 {
-  "generated_at": "2026-12-06T15:19:25.481953+00:00",
+  "generated_at": "2026-12-07T18:36:29.190051+00:00",
   "archive": [
+    {
+      "date": "2026-12-07",
+      "total": 31,
+      "categories": {
+        "breaking": 0,
+        "research": 29,
+        "industry": 0,
+        "tools": 2
+      },
+      "articles": [
+        {
+          "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "url": "https://arxiv.org/abs/2612.06323",
+          "source": "arXiv AI/ML",
+          "summary": "06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement Circumstances evolve, and users typically communicate these shifts through life e",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Zarreen Reza",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+          "url": "https://arxiv.org/abs/2612.06327",
+          "source": "arXiv AI/ML",
+          "summary": "06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly We test seven models from four providers on the Oil Wildcatter influence diagram, a cla",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Rakshitha Ireddi, Yashwanth Devavarapu, Ross D. Shachter",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+          "url": "https://arxiv.org/abs/2612.06334",
+          "source": "arXiv AI/ML",
+          "summary": "06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and ",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Yun-Yun Tsai, Renjie Li, Ming Yin, Xuyang Zhao, Duo Ding, Junfeng Yang",
+          "tags": [
+            "cs.AI",
+            "cs.MA"
+          ]
+        },
+        {
+          "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+          "url": "https://arxiv.org/abs/2612.06345",
+          "source": "arXiv AI/ML",
+          "summary": "06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log We propose Language-Mass Precision (",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Paolo Ceravolo, Samira Maghool, Sylvio Barbon Jr",
+          "tags": [
+            "cs.AI",
+            "cs.FL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+          "url": "https://arxiv.org/abs/2612.06351",
+          "source": "arXiv AI/ML",
+          "summary": "06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward An es",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Jianqing Fan, Ruirong Feng, Qishuo Yin",
+          "tags": [
+            "cs.AI",
+            "stat.ML"
+          ]
+        },
+        {
+          "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+          "url": "https://arxiv.org/abs/2612.06375",
+          "source": "arXiv AI/ML",
+          "summary": "06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions Relevant evidenc",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Ziyi Shi, Chenlu Wang, Junjie Yang, Xusen Guo, Yuyan Li, Yusong Huang, Xinhu Zheng, Hongliang Lu, Hai Yang",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+          "url": "https://arxiv.org/abs/2612.06379",
+          "source": "arXiv AI/ML",
+          "summary": "06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction Recog",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Guang Yang, Fengchen Liu",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+          "url": "https://arxiv.org/abs/2612.06384",
+          "source": "arXiv AI/ML",
+          "summary": "06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging Existing selective judging methods",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Yiquan Liu, Sheng Chang, Webo Gao, Zirui Hu, Zheng Zhang",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+          "url": "https://arxiv.org/abs/2612.06385",
+          "source": "arXiv AI/ML",
+          "summary": "06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distri",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Muralidhar Kurni, Ramesh Krishnamaneni",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+          "url": "https://arxiv.org/abs/2612.06387",
+          "source": "arXiv AI/ML",
+          "summary": "06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants ",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Sean Paul Bergeron, Evgeny Livshits, Konstantin Berlin",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+          "url": "https://arxiv.org/abs/2612.06435",
+          "source": "arXiv AI/ML",
+          "summary": "06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others Under expert p",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Deepak Kumar, Divakar Kumar Yadav, Tian Zhao",
+          "tags": [
+            "cs.AI",
+            "cs.DC",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+          "url": "https://arxiv.org/abs/2612.06477",
+          "source": "arXiv AI/ML",
+          "summary": "06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve In this paper, we introduce Kybos, a neur",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Pranav Azad, Eren Bilen",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+          "url": "https://arxiv.org/abs/2612.06494",
+          "source": "arXiv AI/ML",
+          "summary": "06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form We developed an",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Nevo Levi, Yuval Shahar",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+          "url": "https://arxiv.org/abs/2612.06496",
+          "source": "arXiv AI/ML",
+          "summary": "06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations Tha",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Guillermo Bosch",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.CY"
+          ]
+        },
+        {
+          "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+          "url": "https://arxiv.org/abs/2612.06546",
+          "source": "arXiv AI/ML",
+          "summary": "06546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Zhixiao Fu, Difan Jiao, Ashton Anderson",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Foundation Modeling for Payment Intelligence",
+          "url": "https://arxiv.org/abs/2612.06555",
+          "source": "arXiv AI/ML",
+          "summary": "06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences Building intelligent syste",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Yuehan Qin, Yingtong Dou, Chenxiao Yu, Jiate Li, Wei Yang, Zixiang Xu, Yue Zhao, Yuzhong Chen, Yiwei Cai",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+          "url": "https://arxiv.org/abs/2612.06564",
+          "source": "arXiv AI/ML",
+          "summary": "06564v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundat",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Marija Pizurica, Max Van Puyvelde, Ibrahim Gulluk, Olivier Gevaert",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+          "url": "https://arxiv.org/abs/2612.06650",
+          "source": "arXiv AI/ML",
+          "summary": "06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing It writes and erases factual associations, preserves selected behaviou",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Martin Schr\\\"oder",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+          "url": "https://arxiv.org/abs/2612.06667",
+          "source": "arXiv AI/ML",
+          "summary": "06667v1 Announce Type: new Abstract: Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an endpoint: it m",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Jiankai Jin, Xiangzheng Zhang, Zhao Liu, Wenzhuo Xu, Dongdong Yang, Deyue Zhang, Quanchen Zou",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+          "url": "https://arxiv.org/abs/2612.06694",
+          "source": "arXiv AI/ML",
+          "summary": "06694v1 Announce Type: new Abstract: Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats Inspired by lessons from nat",
+          "category": "research",
+          "published_at": "2026-12-07T00:00:00-05:00",
+          "author": "Jake Silberg, Anshul Kundaje, James Zou",
+          "tags": [
+            "cs.AI"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "total": 2,
