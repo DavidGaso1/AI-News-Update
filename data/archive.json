@@ -1,6 +1,269 @@
 {
-  "generated_at": "2026-12-07T18:36:29.190051+00:00",
+  "generated_at": "2026-12-08T17:45:09.039096+00:00",
   "archive": [
+    {
+      "date": "2026-12-08",
+      "total": 38,
+      "categories": {
+        "breaking": 1,
+        "research": 32,
+        "industry": 3,
+        "tools": 2
+      },
+      "articles": [
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI Blog",
+          "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement OpenAI engineers will continue working with the investment firm’s teams",
+          "category": "breaking",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Company"
+          ]
+        },
+        {
+          "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+          "url": "https://arxiv.org/abs/2612.07999",
+          "source": "arXiv CL",
+          "summary": "07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its con",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Elira Dervishi, Luan Vejsiu, Ingrid Petrova",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+          "url": "https://arxiv.org/abs/2612.08000",
+          "source": "arXiv CL",
+          "summary": "08000v1 Announce Type: new Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified Existing WordNet based approaches fail in case of non-",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Saket Karve, Vasisht Shende, Swaroop Hople",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+          "url": "https://arxiv.org/abs/2612.08167",
+          "source": "arXiv CL",
+          "summary": "08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achiev",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Lijinghua Zhang, Wenbo Zhang, Hengrui Cai",
+          "tags": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+          "url": "https://arxiv.org/abs/2612.08248",
+          "source": "arXiv CL",
+          "summary": "08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living con",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Satiyabooshan Murugaboopathy, Connor T. Jerzak, Adel Daoud",
+          "tags": [
+            "cs.CL",
+            "cs.CY"
+          ]
+        },
+        {
+          "title": "Corpora Generation for Urdu Grammatical Error Correction",
+          "url": "https://arxiv.org/abs/2612.08272",
+          "source": "arXiv CL",
+          "summary": "08272v1 Announce Type: new Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets This paper addresses the challenge of generating",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Syed Ahad, Burhanuddin Ezzi, Arsalan Hussain, Sandesh Kumar, Abdul Samad",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+          "url": "https://arxiv.org/abs/2612.08318",
+          "source": "arXiv CL",
+          "summary": "08318v1 Announce Type: new Abstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task Agentic search over edits is expected to outperform a s",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Akhil Kasturi, Sahil Sen, Elias Lumer, Vamse Kumar Subbiah",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+          "url": "https://arxiv.org/abs/2612.08325",
+          "source": "arXiv CL",
+          "summary": "08325v1 Announce Type: new Abstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM applica",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Khoi-Nguyen Tran, Frederick Reiss, Marina Danilevsky",
+          "tags": [
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+          "url": "https://arxiv.org/abs/2612.08326",
+          "source": "arXiv CL",
+          "summary": "08326v1 Announce Type: new Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failu",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Shanmukha Guttula, Yi Zho, Rohan Kulkarni, Sadhana Kumaravel, Siva Sankalp Patel, Kshitij Fadnis, Sara Rosenthal, Sungeun An, Chad DeLuca, Hima Patel, Danish Contractor",
+          "tags": [
+            "cs.CL",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+          "url": "https://arxiv.org/abs/2612.08335",
+          "source": "arXiv CL",
+          "summary": "08335v1 Announce Type: new Abstract: Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet ",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Jason Lubken, Mary M. Lucas, Shasshank Sethuraman, Barry D. Fuchs",
+          "tags": [
+            "cs.CL",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+          "url": "https://arxiv.org/abs/2612.08358",
+          "source": "arXiv CL",
+          "summary": "08358v1 Announce Type: new Abstract: How do vision-language models (VLMs) use information from images In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro,",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Yuanao Wang, Isabel Papadimitriou",
+          "tags": [
+            "cs.CL",
+            "cs.CV"
+          ]
+        },
+        {
+          "title": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+          "url": "https://arxiv.org/abs/2612.08376",
+          "source": "arXiv CL",
+          "summary": "08376v1 Announce Type: new Abstract: As Large Language Models (LLMs) take part in human co-creation and group decision-making, they must be able to trace where an idea came from and what became of it ",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Jiazheng Li, Xiaotian Su, Dylan Banarse, Amal Rannen-Triki, Ulrich Paquet, Rida Qadri, Daphne Ippolito, Sian Gooding, Kory Mathewson, Laura Rimell, Piotr Mirowski",
+          "tags": [
+            "cs.CL",
+            "cs.HC"
+          ]
+        },
+        {
+          "title": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
+          "url": "https://arxiv.org/abs/2612.08502",
+          "source": "arXiv CL",
+          "summary": "08502v1 Announce Type: new Abstract: Multiple large language models (LLMs) can now correct the same learner text at little cost When they agree, how useful is that agreement for building grammatical e",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Mengyang Qiu, Yuchen Li, Yang Gu, Zihao Huang, Jungyeul Park",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text",
+          "url": "https://arxiv.org/abs/2612.08513",
+          "source": "arXiv CL",
+          "summary": "08513v1 Announce Type: new Abstract: Multiple business scenarios require an automated generation of descriptive human-readable long text from structured input data, where the source is typically a hig",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Bhavyajeet Singh, Aditya Hari, Rahul Mehta, Tushar Abhishek, Manish Gupta, Vasudeva Varma",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
+          "url": "https://arxiv.org/abs/2612.08544",
+          "source": "arXiv CL",
+          "summary": "08544v1 Announce Type: new Abstract: LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar We present ",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Josh McGiff, Derek Hargitt, Nikola S. Nikolov",
+          "tags": [
+            "cs.CL",
+            "cs.AI",
+            "cs.HC"
+          ]
+        },
+        {
+          "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+          "url": "https://arxiv.org/abs/2612.08550",
+          "source": "arXiv CL",
+          "summary": "08550v1 Announce Type: new Abstract: LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making We introduce FinAuditor,",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Tianshi Cai, Zimu Wang, Xueqing Peng, Sophia Ananiadou, Jiahuan Pei",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Representing Text for Continuous Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.08555",
+          "source": "arXiv CL",
+          "summary": "08555v1 Announce Type: new Abstract: Continuous diffusion language models (DLMs) generate text by updating continuous states and recovering discrete tokens from them Representation choice determines t",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Shuze Liu, Lincan Li, Yushun Dong",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+          "url": "https://arxiv.org/abs/2612.08561",
+          "source": "arXiv CL",
+          "summary": "08561v1 Announce Type: new Abstract: Telecommunications applications increasingly rely on question answering (QA) for standards interpretation, troubleshooting, and operational support In these settin",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Dun Yuan, Di Wu, Xue Liu",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records",
+          "url": "https://arxiv.org/abs/2612.08613",
+          "source": "arXiv CL",
+          "summary": "08613v1 Announce Type: new Abstract: Inka knotted-cord records (khipus) are studied as accounting devices and as a candidate non-alphabetic notation Corpus-based work depends on finding parallel passa",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Maria Contreras",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+          "url": "https://arxiv.org/abs/2612.08622",
+          "source": "arXiv CL",
+          "summary": "08622v1 Announce Type: new Abstract: Long-context inference with large language models (LLMs) incurs substantial latency and memory costs Attention-based prompt compression offers a training-free solu",
+          "category": "research",
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "author": "Xiaolong Meng, Junping Du, Zhe Xue, Yingxia Shao, Zeli Guan, Tong Zhao, Di Wang, Ming Weng",
+          "tags": [
+            "cs.CL",
+            "cs.AI"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "total": 31,
