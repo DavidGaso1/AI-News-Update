@@ -1,6 +1,268 @@
 {
-  "generated_at": "2026-12-13T20:58:36.729080+00:00",
+  "generated_at": "2026-12-15T00:43:26.071363+00:00",
   "archive": [
+    {
+      "date": "2026-12-15",
+      "total": 50,
+      "categories": {
+        "breaking": 6,
+        "research": 43,
+        "industry": 1,
+        "tools": 0
+      },
+      "articles": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "OpenAI Blog",
+          "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop Dress up an elf, design your own toy, or put your own spin on a classic holiday story",
+          "category": "breaking",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "OpenAI Blog",
+          "summary": "Skydive lets ChatGPT see and operate your Mac in real time Give it typed or voice instructions and guide it while it works",
+          "category": "breaking",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Product"
+          ]
+        },
+        {
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "source": "OpenAI Blog",
+          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs",
+          "category": "breaking",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Intelligence Age"
+          ]
+        },
+        {
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement",
+          "category": "breaking",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Company"
+          ]
+        },
+        {
+          "title": "How teams across MIXI build software with Codex",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "source": "OpenAI Blog",
+          "summary": "MIXI uses Codex to test mobile games and build tools across teams One employee who had never coded connected a robot to a sensor for a trial in about a week",
+          "category": "breaking",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "source": "OpenAI Blog",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production",
+          "category": "breaking",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "source": "Microsoft Research Blog",
+          "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained",
+          "category": "research",
+          "published_at": "2026-12-14T17:01:03+00:00",
+          "author": "Mark Russinovich",
+          "tags": [
+            "Research Blog"
+          ]
+        },
+        {
+          "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+          "url": "https://arxiv.org/abs/2612.17398",
+          "source": "arXiv AI/ML",
+          "summary": "17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are ",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Jim Woodcock",
+          "tags": [
+            "cs.AI",
+            "cs.LO"
+          ]
+        },
+        {
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "url": "https://arxiv.org/abs/2612.17405",
+          "source": "arXiv AI/ML",
+          "summary": "17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context Pur",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Niv Vaknin, Daniel Yellin",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "url": "https://arxiv.org/abs/2612.17422",
+          "source": "arXiv AI/ML",
+          "summary": "17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a mod",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Qingchuan Zhu, Shuyue Tong, Pengju Ren",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "url": "https://arxiv.org/abs/2612.17425",
+          "source": "arXiv AI/ML",
+          "summary": "17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundar",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Linzhe Zhang, Changming Xu",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+          "url": "https://arxiv.org/abs/2612.17446",
+          "source": "arXiv AI/ML",
+          "summary": "17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers As well as providing greater",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Patrick Rubin-Delanchy, Andrew Jones",
+          "tags": [
+            "cs.AI",
+            "stat.ME",
+            "stat.ML"
+          ]
+        },
+        {
+          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "url": "https://arxiv.org/abs/2612.17451",
+          "source": "arXiv AI/ML",
+          "summary": "17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair We introduce Reusable Partial-Order Skills ",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
+          "tags": [
+            "cs.AI",
+            "stat.AP",
+            "stat.ME"
+          ]
+        },
+        {
+          "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "url": "https://arxiv.org/abs/2612.17452",
+          "source": "arXiv AI/ML",
+          "summary": "17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Chao Gao, Chaohui Guo",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+          "url": "https://arxiv.org/abs/2612.17453",
+          "source": "arXiv AI/ML",
+          "summary": "17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows Existing memory methods often",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Donghua Cai, Yunfei Chu, Yongheng Deng, Ruixun Liu, Yuxuan Wang, Hongcheng Liu, Jin Xu, Ju Ren",
+          "tags": [
+            "cs.AI",
+            "cs.SD",
+            "eess.AS"
+          ]
+        },
+        {
+          "title": "When Should Agents Build Reusable Tools?",
+          "url": "https://arxiv.org/abs/2612.17463",
+          "source": "arXiv AI/ML",
+          "summary": "17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may ",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Jianyu Xu, Bryan Wilder, Aarti Singh",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+          "url": "https://arxiv.org/abs/2612.17495",
+          "source": "arXiv AI/ML",
+          "summary": "17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments Recent work scales the number of synthesized environments and tools",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Dongkeun Yoon, Sagnik Das, Wei Zhu, Shabnam Ghadar, Peng Tang",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+          "url": "https://arxiv.org/abs/2612.17521",
+          "source": "arXiv AI/ML",
+          "summary": "17521v1 Announce Type: new Abstract: Oral argument is the one public moment at which appellate judges react to the parties before they decide Supreme Court has shown that justices' questions and vocal",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Surya Saka",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "The Agreement Trap in Human-AI Decision-Making",
+          "url": "https://arxiv.org/abs/2612.17588",
+          "source": "arXiv AI/ML",
+          "summary": "17588v1 Announce Type: new Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shor",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Prasanna Parasurama, Panos Ipeirotis",
+          "tags": [
+            "cs.AI",
+            "cs.CY",
+            "cs.HC",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+          "url": "https://arxiv.org/abs/2612.17594",
+          "source": "arXiv AI/ML",
+          "summary": "17594v1 Announce Type: new Abstract: Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into",
+          "category": "research",
+          "published_at": "2026-12-14T00:00:00-05:00",
+          "author": "Mahimul Islam",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "total": 13,
