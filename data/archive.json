@@ -1,6 +1,266 @@
 {
-  "generated_at": "2026-12-15T00:43:26.071363+00:00",
+  "generated_at": "2026-12-16T01:57:40.558134+00:00",
   "archive": [
+    {
+      "date": "2026-12-16",
+      "total": 50,
+      "categories": {
+        "breaking": 5,
+        "research": 35,
+        "industry": 4,
+        "tools": 6
+      },
+      "articles": [
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI Blog",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI",
+          "category": "breaking",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Intelligence Age"
+          ]
+        },
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability Some flaws may be more reliably exploitable than previously thought",
+          "category": "breaking",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Research"
+          ]
+        },
+        {
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "source": "OpenAI Blog",
+          "summary": "1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review",
+          "category": "breaking",
+          "published_at": "2026-12-15T08:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "source": "OpenAI Blog",
+          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries See how frontier firms work with AI and how to prepare for agentic enterprises in 2027",
+          "category": "breaking",
+          "published_at": "2026-12-15T06:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Company"
+          ]
+        },
+        {
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "source": "OpenAI Blog",
+          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes",
+          "category": "breaking",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "url": "https://arxiv.org/abs/2612.19048",
+          "source": "arXiv AI/ML",
+          "summary": "19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably a",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Kiran Pradeep, Aditya Tomar, Nihar Ranjan Sahoo, Pushpak Bhattacharyya",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "The Last Mile of Model Safety: Targeted Model Repair",
+          "url": "https://arxiv.org/abs/2612.19057",
+          "source": "arXiv AI/ML",
+          "summary": "19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bound",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Pratinav Seth, Ashim Dhor, Saisab Sadhu, Soham Bhattacharjee, Hem Gosalia, Vinay Kumar Sankarapu",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+          "url": "https://arxiv.org/abs/2612.19067",
+          "source": "arXiv AI/ML",
+          "summary": "19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents As cloud infrastructure is inherently sha",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Minghao Li, Ziqian Liu, Daqian Ding, Ziyu Mao, Xiangrui Yang, Si Qin, Tianyin Xu, Yiming Qiu",
+          "tags": [
+            "cs.AI",
+            "cs.LG",
+            "cs.MA"
+          ]
+        },
+        {
+          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+          "url": "https://arxiv.org/abs/2612.19157",
+          "source": "arXiv AI/ML",
+          "summary": "19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures A resolved turbulen",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Can Yang, Xin Zhang, Zhenzhong Wang, Donglin Cao, Dazhen Lin, Min Jiang",
+          "tags": [
+            "cs.AI",
+            "cs.LG",
+            "physics.flu-dyn"
+          ]
+        },
+        {
+          "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+          "url": "https://arxiv.org/abs/2612.19200",
+          "source": "arXiv AI/ML",
+          "summary": "19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error We propose the Reflect-Abstra",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Rudrendu Kumar Paul, Sourav Nandy",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+          "url": "https://arxiv.org/abs/2612.19215",
+          "source": "arXiv AI/ML",
+          "summary": "19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems It divides review into stages, con",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Shintaro Mori, Yuto Nogata, Haruto Saito",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+          "url": "https://arxiv.org/abs/2612.19228",
+          "source": "arXiv AI/ML",
+          "summary": "19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state ",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Mannas AI,  :, Durga Sankari S., Parshva Runwal, Hryadyansh Saraswat, Vatsal Hariramani, Mahir Jain, Aditya Ray Mishra,  Uthamkumar, Lakshya Saini, Siddharth Panwar, Sandeep Singh",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "url": "https://arxiv.org/abs/2612.19234",
+          "source": "arXiv AI/ML",
+          "summary": "19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support However, generating warm and sup",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Jinhao Song, Shan Liang, Yiqun Yue, Zhuhuayang Zhang, Zewei Li",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+          "url": "https://arxiv.org/abs/2612.19275",
+          "source": "arXiv AI/ML",
+          "summary": "19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret We study",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Sanket Bhat, Taha Bahadori",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+          "url": "https://arxiv.org/abs/2612.19276",
+          "source": "arXiv AI/ML",
+          "summary": "19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunothe",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Yuyan Zhang, Yiling Zhou, Xinyuan Zhu, Jiadong Lu, Xinting Hu, Fuli Feng",
+          "tags": [
+            "cs.AI",
+            "cs.LG",
+            "q-bio.BM"
+          ]
+        },
+        {
+          "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+          "url": "https://arxiv.org/abs/2612.19294",
+          "source": "arXiv AI/ML",
+          "summary": "19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior Pairing ",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Boyang Yi, Ningning Xu",
+          "tags": [
+            "cs.AI",
+            "cs.CR",
+            "cs.SE"
+          ]
+        },
+        {
+          "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+          "url": "https://arxiv.org/abs/2612.19310",
+          "source": "arXiv AI/ML",
+          "summary": "19310v1 Announce Type: new Abstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts s",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Dong Hyeon Park, Yikai Zhao, Saurabh Pandey, Pradeep Kumar Misra, Arun Bhat Kottur",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Automating Auditing Games of Sandbagging",
+          "url": "https://arxiv.org/abs/2612.19345",
+          "source": "arXiv AI/ML",
+          "summary": "19345v1 Announce Type: new Abstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably We stu",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Christopher Ta, Anna Upreti, David Williams-King, Alan Cooney, Shi Feng",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+          "url": "https://arxiv.org/abs/2612.19368",
+          "source": "arXiv AI/ML",
+          "summary": "19368v1 Announce Type: new Abstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quant",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Zi Yang, Naigang Wang, Penghang Yin",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+          "url": "https://arxiv.org/abs/2612.19399",
+          "source": "arXiv AI/ML",
+          "summary": "19399v1 Announce Type: new Abstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust We introduce A",
+          "category": "research",
+          "published_at": "2026-12-15T00:00:00-05:00",
+          "author": "Ray-Yuan Chung, Muying Li, Millie Wu, Ari Pollack, Wanda Pratt, Lena Mamykina, Xuhai Orson Xu",
+          "tags": [
+            "cs.AI",
+            "cs.HC"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "total": 50,
