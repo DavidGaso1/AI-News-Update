@@ -1,6 +1,198 @@
 {
-  "generated_at": "2026-12-18T12:03:47.696479+00:00",
+  "generated_at": "2026-12-19T11:33:51.642746+00:00",
   "archive": [
+    {
+      "date": "2026-12-19",
+      "total": 17,
+      "categories": {
+        "breaking": 7,
+        "research": 1,
+        "industry": 2,
+        "tools": 7
+      },
+      "articles": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them",
+          "category": "breaking",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "author": "",
+          "tags": [
+            "Research"
+          ]
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI Blog",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers",
+          "category": "breaking",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Engineering"
+          ]
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI Blog",
+          "summary": "2 brings full-duplex video to ChatGPT and the OpenAI API It can see what you share while listening and responding to you in real time",
+          "category": "breaking",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Release"
+          ]
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "source": "OpenAI Blog",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems",
+          "category": "breaking",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "source": "OpenAI Blog",
+          "summary": "6 speeds up reviews and cuts token use compared with GPT-5 5, while GPT-6 raises the share of bug findings users act on by 20%",
+          "category": "breaking",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Startup"
+          ]
+        },
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI Blog",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin",
+          "category": "breaking",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Product"
+          ]
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI models sped up inference on Etched chips In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling",
+          "category": "breaking",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Multi-cluster is where you start, not where you end up",
+          "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+          "source": "Together AI Blog",
+          "summary": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue",
+          "category": "research",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "Google DeepMind Blog",
+          "summary": "",
+          "category": "industry",
+          "published_at": "2026-12-16T20:03:38+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "source": "Google DeepMind Blog",
+          "summary": "",
+          "category": "industry",
+          "published_at": "2026-12-16T16:00:35+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-18T05:00:13+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-17T19:24:18+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-17T17:52:43+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "author": "",
+          "tags": []
+        },
+        {
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "Hugging Face Blog",
+          "summary": "",
+          "category": "tools",
+          "published_at": "2026-12-16T12:20:44+00:00",
+          "author": "",
+          "tags": []
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "total": 50,
