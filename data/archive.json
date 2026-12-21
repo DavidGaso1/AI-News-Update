@@ -1,6 +1,271 @@
 {
-  "generated_at": "2026-12-20T11:42:48.652793+00:00",
+  "generated_at": "2026-12-21T14:23:57.916599+00:00",
   "archive": [
+    {
+      "date": "2026-12-21",
+      "total": 50,
+      "categories": {
+        "breaking": 4,
+        "research": 45,
+        "industry": 0,
+        "tools": 1
+      },
+      "articles": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results",
+          "category": "breaking",
+          "published_at": "2026-12-21T14:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Release"
+          ]
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI Blog",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time",
+          "category": "breaking",
+          "published_at": "2026-12-21T06:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Science"
+          ]
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch",
+          "category": "breaking",
+          "published_at": "2026-12-21T05:44:00+00:00",
+          "author": "",
+          "tags": [
+            "Publication"
+          ]
+        },
+        {
+          "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+          "url": "https://arxiv.org/abs/2612.29805",
+          "source": "arXiv AI/ML",
+          "summary": "29805v1 Announce Type: new Abstract: Schools may use a detector to flag writing as AI-generated Text watermarks promise that honest writing is almost never flagged We audit seven shipped decision rule",
+          "category": "breaking",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Ye Ye, Weicheng Wang",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+          "url": "https://arxiv.org/abs/2612.29581",
+          "source": "arXiv AI/ML",
+          "summary": "29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced fro",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "source": "arXiv AI/ML",
+          "summary": "29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes Such ",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+          "url": "https://arxiv.org/abs/2612.29654",
+          "source": "arXiv AI/ML",
+          "summary": "29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4 0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we e",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "T. J. Barton",
+          "tags": [
+            "cs.AI",
+            "cs.CC",
+            "cs.CR",
+            "cs.DS",
+            "cs.SC"
+          ]
+        },
+        {
+          "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+          "url": "https://arxiv.org/abs/2612.29685",
+          "source": "arXiv AI/ML",
+          "summary": "29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family A variety of previously published self-recognition and se",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Elijah N. Boardman",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+          "url": "https://arxiv.org/abs/2612.29693",
+          "source": "arXiv AI/ML",
+          "summary": "29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search Echoing LLMs, prev",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+          "url": "https://arxiv.org/abs/2612.29697",
+          "source": "arXiv AI/ML",
+          "summary": "29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next Whole-brain fMRI foundation models, however",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Ricardo Santana, Ekaterina Torubarova, Julia Udden, Andre Pereira",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Encoding Move Recommendations using Hanabi Hints",
+          "url": "https://arxiv.org/abs/2612.29698",
+          "source": "arXiv AI/ML",
+          "summary": "29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints However, the choice among legitimate hints can carry a conventional message We generalize Cox et al",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Yongtai Wan",
+          "tags": [
+            "cs.AI",
+            "cs.MA"
+          ]
+        },
+        {
+          "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+          "url": "https://arxiv.org/abs/2612.29743",
+          "source": "arXiv AI/ML",
+          "summary": "29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental cond",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Pascal Nsunba Kanuayi, Jean Frederic Isingizwe Nturambirwe, Clement Nthambazale Nyirenda",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+          "url": "https://arxiv.org/abs/2612.29747",
+          "source": "arXiv AI/ML",
+          "summary": "29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models Recent work shows t",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Subrahmanyam Arunachalam, Karthik Ragunath Ananda Kumar",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+          "url": "https://arxiv.org/abs/2612.29759",
+          "source": "arXiv AI/ML",
+          "summary": "29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop We in",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+          "url": "https://arxiv.org/abs/2612.29776",
+          "source": "arXiv AI/ML",
+          "summary": "29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent ",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Mariyam Mohamed Ayoob",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+          "url": "https://arxiv.org/abs/2612.29781",
+          "source": "arXiv AI/ML",
+          "summary": "29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-e",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "T. J. Barton, DX Research Group",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Cut Generation with Large Language Models and Formal Verification",
+          "url": "https://arxiv.org/abs/2612.29783",
+          "source": "arXiv AI/ML",
+          "summary": "29783v1 Announce Type: new Abstract: Cutting planes are an important component of modern mixed integer programming solvers However, developing a new cut family traditionally requires substantial effor",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Yuan Sun, Andreas T. Ernst, Xiaodong Li, Angus Kenny, Simon Bowly",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+          "url": "https://arxiv.org/abs/2612.29806",
+          "source": "arXiv AI/ML",
+          "summary": "29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires When runtime checks correct such failures, their explanations provide learning signals ",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Han Guo, Mingshi Chen, Pengtao Xie",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+          "url": "https://arxiv.org/abs/2612.29807",
+          "source": "arXiv AI/ML",
+          "summary": "29807v1 Announce Type: new Abstract: Large language models have made substantial progress in reasoning and task execution, but extending their capabilities to long-horizon operations requires careful ",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Ehsan Latif, Hormoz Shahrzad, Babak Hodjat, Risto Miikkulainen, Elliot Meyerson",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+          "url": "https://arxiv.org/abs/2612.29820",
+          "source": "arXiv AI/ML",
+          "summary": "29820v1 Announce Type: new Abstract: As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance Evolving existing tasks introduces n",
+          "category": "research",
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "author": "Zhenbang Du, Kejing Xia, Junyu Zhang, Shenglong Yao, Zhiyi Shi, Zhiwei Zheng, Jun Luo, Xiangchi Yuan, Dachuan Shi, Qirui Jin, Wenke Lee",
+          "tags": [
+            "cs.AI"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "total": 17,
