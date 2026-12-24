@@ -1,115 +1,916 @@
 {
-  "generated_at": "2026-12-23T13:11:40.477088+00:00",
-  "article_count": 4,
+  "generated_at": "2026-12-24T13:20:33.153052+00:00",
+  "article_count": 32,
   "categories": {
     "breaking": [
       {
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
         "source": "OpenAI Blog",
-        "summary": "Explore the new ChatGPT for Financial Services with GPT-6 3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
         "category": "breaking",
-        "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-23T13:11:11.227748+00:00",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "fetched_at": "2026-12-24T13:20:02.521805+00:00",
         "author": "",
         "tags": [
-          "Product"
+          "Research"
         ]
       },
       {
-        "title": "Opening an OpenAI Office in Canada",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "source": "OpenAI Blog",
-        "summary": "OpenAI is opening an office in Toronto and hiring locally See how Canadian companies use AI to manage inventory and review financial documents",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control",
         "category": "breaking",
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "fetched_at": "2026-12-23T13:11:11.273154+00:00",
-        "author": "",
-        "tags": [
-          "Company"
-        ]
-      }
-    ],
-    "research": [
-      {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "OpenAI Blog",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run We explain how teams assess alignment, containment, and monitoring",
-        "category": "research",
-        "published_at": "2026-12-22T12:00:00+00:00",
-        "fetched_at": "2026-12-23T13:11:11.253185+00:00",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "fetched_at": "2026-12-24T13:20:02.533797+00:00",
         "author": "",
         "tags": [
           "Safety and Alignment"
         ]
       }
     ],
-    "industry": [
+    "research": [
       {
-        "title": "Bringing real-time security oversight to AI agents",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-        "source": "Google DeepMind Blog",
-        "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-        "category": "industry",
-        "published_at": "2026-12-22T14:02:46+00:00",
-        "fetched_at": "2026-12-23T13:11:16.776387+00:00",
-        "author": "",
-        "tags": []
+        "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+        "url": "https://arxiv.org/abs/2612.37772",
+        "source": "arXiv ML",
+        "summary": "37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty Such behaviour requires integrating information about the external world and the body's internal st",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.225323+00:00",
+        "author": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+        "tags": [
+          "cs.LG",
+          "cs.AI",
+          "q-bio.NC"
+        ]
+      },
+      {
+        "title": "When Decodable Grid States Fail to Compose",
+        "url": "https://arxiv.org/abs/2612.37803",
+        "source": "arXiv ML",
+        "summary": "37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it Models often struggle to combine operations they have learned individually We investigat",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.239846+00:00",
+        "author": "Zhiyuan Tao",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+        "url": "https://arxiv.org/abs/2612.37828",
+        "source": "arXiv ML",
+        "summary": "37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows It is tempting to conclude that the algorithms coordinate by",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.264181+00:00",
+        "author": "Rohan Pandey, Shree Murthy",
+        "tags": [
+          "cs.LG",
+          "cs.GT",
+          "cs.MA",
+          "econ.GN",
+          "q-fin.EC"
+        ]
+      },
+      {
+        "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+        "url": "https://arxiv.org/abs/2612.37870",
+        "source": "arXiv ML",
+        "summary": "37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design These problems combine continuous geometry wit",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.288155+00:00",
+        "author": "Christophe Hatterer, Rosen Ting-Ying Yu, Faez Ahmed",
+        "tags": [
+          "cs.LG",
+          "math.OC"
+        ]
+      },
+      {
+        "title": "Neural Cellular Automata for Combinatorial Optimization",
+        "url": "https://arxiv.org/abs/2612.37874",
+        "source": "arXiv ML",
+        "summary": "37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.305297+00:00",
+        "author": "Idriss Malek, Abdessalam Ed-dib",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+        "url": "https://arxiv.org/abs/2612.37880",
+        "source": "arXiv ML",
+        "summary": "37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion On CompMo, a fixed one-cycle exit was fastest",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.331654+00:00",
+        "author": "Andreas Hirnsperger, Bertram Taetz",
+        "tags": [
+          "cs.LG",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+        "url": "https://arxiv.org/abs/2612.37893",
+        "source": "arXiv ML",
+        "summary": "37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge Since a DNN may n",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.358983+00:00",
+        "author": "Anup Shakya, Abisha Thapa Magar, Somdeb Sarkhel, Deepak Venugopal",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+        "url": "https://arxiv.org/abs/2612.37926",
+        "source": "arXiv ML",
+        "summary": "37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling Such a representation encodes the information that downstream tasks need and",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.379889+00:00",
+        "author": "Mats Ole Kurz, Raphael Schwinger, Sven Tomforde",
+        "tags": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV",
+          "cs.RO"
+        ]
+      },
+      {
+        "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+        "url": "https://arxiv.org/abs/2612.37934",
+        "source": "arXiv ML",
+        "summary": "37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives Sparse Mixture-of-Experts (",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.397560+00:00",
+        "author": "Harshavardhan Adepu, Vikas Singh",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+        "url": "https://arxiv.org/abs/2612.37948",
+        "source": "arXiv ML",
+        "summary": "37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures Embedded frameworks like TensorFlow Lite Micro (TFLM) run quanti",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.422920+00:00",
+        "author": "Bobby Labonite, Gonzalo Hartstein, Sepehr Tabrizchi, Arman Roohi",
+        "tags": [
+          "cs.LG",
+          "cs.AR"
+        ]
+      },
+      {
+        "title": "Higher-order Lie group solvers for protein backbone generative models",
+        "url": "https://arxiv.org/abs/2612.37989",
+        "source": "arXiv ML",
+        "summary": "37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group In Euclide",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.445807+00:00",
+        "author": "Barbora Barancikova, Cristopher Salvi",
+        "tags": [
+          "cs.LG",
+          "q-bio.QM"
+        ]
+      },
+      {
+        "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+        "url": "https://arxiv.org/abs/2612.37991",
+        "source": "arXiv ML",
+        "summary": "37991v1 Announce Type: new Abstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.478968+00:00",
+        "author": "Akshay Koul, Sugumar Murugesan, Xiaoyu Chu, Prithvi Sen",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+        "url": "https://arxiv.org/abs/2612.37997",
+        "source": "arXiv ML",
+        "summary": "37997v1 Announce Type: new Abstract: How much accuracy do tasks lose when they must use the same representation We measure this cost by comparing the best joint prediction with what each task can achi",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.503142+00:00",
+        "author": "Zhongpai Gao",
+        "tags": [
+          "cs.LG",
+          "cs.IT",
+          "math.IT"
+        ]
+      },
+      {
+        "title": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+        "url": "https://arxiv.org/abs/2612.38014",
+        "source": "arXiv ML",
+        "summary": "38014v1 Announce Type: new Abstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time Lagrangian and constraine",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.535710+00:00",
+        "author": "Maksim Anisimov, Matthew Wicker, Francesco Belardinelli",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+        "url": "https://arxiv.org/abs/2612.38049",
+        "source": "arXiv ML",
+        "summary": "38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.568979+00:00",
+        "author": "Jakob Johnson, Tolga Tasdizen",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+        "url": "https://arxiv.org/abs/2612.38050",
+        "source": "arXiv ML",
+        "summary": "38050v1 Announce Type: new Abstract: A shallow Kolmogorov-Arnold network (KAN) with $m$ hidden nodes computes $F(x)=\\sum_{q=1}^m \\Phi_q(\\sum_{p=1}^n \\phi_{q,p}(x_p))$ Its functions can be read as a la",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.598553+00:00",
+        "author": "Marco Fronzi",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+        "url": "https://arxiv.org/abs/2612.38057",
+        "source": "arXiv ML",
+        "summary": "38057v1 Announce Type: new Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with t",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.624987+00:00",
+        "author": "Fatema Ferdous Tamanna, K. M. Merajul Arefin, Md Abdul Masud",
+        "tags": [
+          "cs.LG",
+          "cs.AI",
+          "q-bio.QM"
+        ]
+      },
+      {
+        "title": "Understanding Transformer Training Dynamics via Decompilation",
+        "url": "https://arxiv.org/abs/2612.38070",
+        "source": "arXiv ML",
+        "summary": "38070v1 Announce Type: new Abstract: Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves bu",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.644693+00:00",
+        "author": "Michael Y. Hu",
+        "tags": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+        "url": "https://arxiv.org/abs/2612.38073",
+        "source": "arXiv ML",
+        "summary": "38073v1 Announce Type: new Abstract: Reservoir computing requires sufficiently rich dynamics, but increasing dynamical complexity does not necessarily improve performance Quantifying task-relevant com",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.670423+00:00",
+        "author": "Yamato Sakurai, Jun Ohkubo",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "RF-SENSE: Passive RF Sensing for Dismount Localization in Occluded Environments",
+        "url": "https://arxiv.org/abs/2612.38082",
+        "source": "arXiv ML",
+        "summary": "38082v1 Announce Type: new Abstract: Sensing supports situational awareness by revealing the location and movement of personnel in mission-critical defense and security operations Electro-optical and ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.695404+00:00",
+        "author": "Shafi Ullah Khan, Madan Baduwal, Vini Chaudhary, Debashri Roy",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Self-Distillation for Multi-Objective Alignment",
+        "url": "https://arxiv.org/abs/2612.38087",
+        "source": "arXiv ML",
+        "summary": "38087v1 Announce Type: new Abstract: Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behav",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.711389+00:00",
+        "author": "Yisheng Zhong, Sijia Liu, Zhuangdi Zhu",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "The Limits of PCA for Interpreting Binary Human Preferences",
+        "url": "https://arxiv.org/abs/2612.38089",
+        "source": "arXiv ML",
+        "summary": "38089v1 Announce Type: new Abstract: Binary preference labels reveal which response won, but not why We test whether applying principal component analysis (PCA) to representation differences of two re",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.731385+00:00",
+        "author": "Carl-Leander Henneking",
+        "tags": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "TASK: Scalable Task-Aware Training Set Selection with Kernels",
+        "url": "https://arxiv.org/abs/2612.38090",
+        "source": "arXiv ML",
+        "summary": "38090v1 Announce Type: new Abstract: Large-scale datasets often contain many redundant or noisy samples, making training data selection important We propose Task-aware Selection with Kernels (TASK), a",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.751725+00:00",
+        "author": "Youhui Ye, Liang Shi, Lanxin Xiang, Xueying Liu, Feng Guo",
+        "tags": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+        "url": "https://arxiv.org/abs/2612.38114",
+        "source": "arXiv ML",
+        "summary": "38114v1 Announce Type: new Abstract: E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term o",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.789492+00:00",
+        "author": "Keerthi Gopalakrishnan, Yiming Che, Parisa Kaghazgaran, Yokila Arora, Sushant Kumar, Kannan Achan",
+        "tags": [
+          "cs.LG",
+          "cs.IR"
+        ]
+      },
+      {
+        "title": "Learning Gaussian Mixture Models using PSD Density Fitting",
+        "url": "https://arxiv.org/abs/2612.38154",
+        "source": "arXiv ML",
+        "summary": "38154v1 Announce Type: new Abstract: We study the problems of density evaluation and learning to sample from a mixture of $k$ Gaussian components in $d$ dimensions with unknown means and covariances, ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.809600+00:00",
+        "author": "Sitan Chen, Alkis Kalavasis",
+        "tags": [
+          "cs.LG",
+          "cs.DS",
+          "math.ST",
+          "stat.ML",
+          "stat.TH"
+        ]
+      },
+      {
+        "title": "Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision",
+        "url": "https://arxiv.org/abs/2612.38157",
+        "source": "arXiv ML",
+        "summary": "38157v1 Announce Type: new Abstract: Vision-language game agents are typically trained to predict the next action from gameplay demonstrations in a supervised fine-tuning (SFT) manner While effective ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.835581+00:00",
+        "author": "Jiahao Wu, Zhengcheng Wang, Xianliang Wang, Wei Qiu, Wentao Zhou, Zhe Ni, Hanlin Yang, Liwen Zhu, Weiming Liu, Shuai Li, Haobo Fu",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Diversity-Preserving RLVR via Information Projection",
+        "url": "https://arxiv.org/abs/2612.38168",
+        "source": "arXiv ML",
+        "summary": "38168v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generat",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.853655+00:00",
+        "author": "Yunlong Hou, Xintian Pan, Fengzhuo Zhang, Jiachun Pan, Zhichao Hou, Dirk Bergemann, Zhuoran Yang",
+        "tags": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+        "url": "https://arxiv.org/abs/2612.38200",
+        "source": "arXiv ML",
+        "summary": "38200v1 Announce Type: new Abstract: Industrial sensor networks rarely produce synchronized, regularly sampled data Channels report at different rates, on events or with delays, so at any moment only ",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.877847+00:00",
+        "author": "Omer Hazan, Zohar Sorek, Matan Pagi, Shahar Rapp, Hagai Ravid",
+        "tags": [
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks",
+        "url": "https://arxiv.org/abs/2612.38202",
+        "source": "arXiv ML",
+        "summary": "38202v1 Announce Type: new Abstract: In this paper, we study Byzantine model-poisoning attacks in federated learning for 6G edge intelligence, where participating nodes may differ in trustworthiness A",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.905540+00:00",
+        "author": "Farhan Hamid, Nicol\\`o Michelusi",
+        "tags": [
+          "cs.LG",
+          "cs.CR",
+          "cs.GT"
+        ]
+      },
+      {
+        "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+        "url": "https://arxiv.org/abs/2612.38204",
+        "source": "arXiv ML",
+        "summary": "38204v1 Announce Type: new Abstract: Vision-language models (VLMs) have achieved strong performance on visual question answering (QA), yet they are ineffective at playing games directly from raw pixel",
+        "category": "research",
+        "published_at": "2026-12-24T00:00:00-05:00",
+        "fetched_at": "2026-12-24T13:19:59.926467+00:00",
+        "author": "Zhengcheng Wang, Jiahao Wu, Ka Yiu Lee, Xianliang Wang, Wenhao Yu, Xinyi Yang, Wentao Zhou, Zhe Ni, Hanlin Yang, Liwen Zhu, Weiming Liu, Stefano V. Albrecht, Yitao Liang, Haobo Fu",
+        "tags": [
+          "cs.LG"
+        ]
       }
     ],
+    "industry": [],
     "tools": []
   },
   "all_articles": [
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI Blog",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6 3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "category": "breaking",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "fetched_at": "2026-12-23T13:11:11.227748+00:00",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "fetched_at": "2026-12-24T13:20:02.521805+00:00",
       "author": "",
       "tags": [
-        "Product"
+        "Research"
       ]
     },
     {
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI Blog",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally See how Canadian companies use AI to manage inventory and review financial documents",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control",
       "category": "breaking",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "fetched_at": "2026-12-23T13:11:11.273154+00:00",
-      "author": "",
-      "tags": [
-        "Company"
-      ]
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI Blog",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run We explain how teams assess alignment, containment, and monitoring",
-      "category": "research",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "fetched_at": "2026-12-23T13:11:11.253185+00:00",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "fetched_at": "2026-12-24T13:20:02.533797+00:00",
       "author": "",
       "tags": [
         "Safety and Alignment"
       ]
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind Blog",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "category": "industry",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "fetched_at": "2026-12-23T13:11:16.776387+00:00",
-      "author": "",
-      "tags": []
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "source": "arXiv ML",
+      "summary": "37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty Such behaviour requires integrating information about the external world and the body's internal st",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.225323+00:00",
+      "author": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.NC"
+      ]
+    },
+    {
+      "title": "When Decodable Grid States Fail to Compose",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "source": "arXiv ML",
+      "summary": "37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it Models often struggle to combine operations they have learned individually We investigat",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.239846+00:00",
+      "author": "Zhiyuan Tao",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+      "url": "https://arxiv.org/abs/2612.37828",
+      "source": "arXiv ML",
+      "summary": "37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows It is tempting to conclude that the algorithms coordinate by",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.264181+00:00",
+      "author": "Rohan Pandey, Shree Murthy",
+      "tags": [
+        "cs.LG",
+        "cs.GT",
+        "cs.MA",
+        "econ.GN",
+        "q-fin.EC"
+      ]
+    },
+    {
+      "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+      "url": "https://arxiv.org/abs/2612.37870",
+      "source": "arXiv ML",
+      "summary": "37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design These problems combine continuous geometry wit",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.288155+00:00",
+      "author": "Christophe Hatterer, Rosen Ting-Ying Yu, Faez Ahmed",
+      "tags": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    {
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "url": "https://arxiv.org/abs/2612.37874",
+      "source": "arXiv ML",
+      "summary": "37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.305297+00:00",
+      "author": "Idriss Malek, Abdessalam Ed-dib",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "url": "https://arxiv.org/abs/2612.37880",
+      "source": "arXiv ML",
+      "summary": "37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion On CompMo, a fixed one-cycle exit was fastest",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.331654+00:00",
+      "author": "Andreas Hirnsperger, Bertram Taetz",
+      "tags": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "url": "https://arxiv.org/abs/2612.37893",
+      "source": "arXiv ML",
+      "summary": "37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge Since a DNN may n",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.358983+00:00",
+      "author": "Anup Shakya, Abisha Thapa Magar, Somdeb Sarkhel, Deepak Venugopal",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "source": "arXiv ML",
+      "summary": "37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling Such a representation encodes the information that downstream tasks need and",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.379889+00:00",
+      "author": "Mats Ole Kurz, Raphael Schwinger, Sven Tomforde",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+      "url": "https://arxiv.org/abs/2612.37934",
+      "source": "arXiv ML",
+      "summary": "37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives Sparse Mixture-of-Experts (",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.397560+00:00",
+      "author": "Harshavardhan Adepu, Vikas Singh",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "url": "https://arxiv.org/abs/2612.37948",
+      "source": "arXiv ML",
+      "summary": "37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures Embedded frameworks like TensorFlow Lite Micro (TFLM) run quanti",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.422920+00:00",
+      "author": "Bobby Labonite, Gonzalo Hartstein, Sepehr Tabrizchi, Arman Roohi",
+      "tags": [
+        "cs.LG",
+        "cs.AR"
+      ]
+    },
+    {
+      "title": "Higher-order Lie group solvers for protein backbone generative models",
+      "url": "https://arxiv.org/abs/2612.37989",
+      "source": "arXiv ML",
+      "summary": "37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group In Euclide",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.445807+00:00",
+      "author": "Barbora Barancikova, Cristopher Salvi",
+      "tags": [
+        "cs.LG",
+        "q-bio.QM"
+      ]
+    },
+    {
+      "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+      "url": "https://arxiv.org/abs/2612.37991",
+      "source": "arXiv ML",
+      "summary": "37991v1 Announce Type: new Abstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.478968+00:00",
+      "author": "Akshay Koul, Sugumar Murugesan, Xiaoyu Chu, Prithvi Sen",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+      "url": "https://arxiv.org/abs/2612.37997",
+      "source": "arXiv ML",
+      "summary": "37997v1 Announce Type: new Abstract: How much accuracy do tasks lose when they must use the same representation We measure this cost by comparing the best joint prediction with what each task can achi",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.503142+00:00",
+      "author": "Zhongpai Gao",
+      "tags": [
+        "cs.LG",
+        "cs.IT",
+        "math.IT"
+      ]
+    },
+    {
+      "title": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+      "url": "https://arxiv.org/abs/2612.38014",
+      "source": "arXiv ML",
+      "summary": "38014v1 Announce Type: new Abstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time Lagrangian and constraine",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.535710+00:00",
+      "author": "Maksim Anisimov, Matthew Wicker, Francesco Belardinelli",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+      "url": "https://arxiv.org/abs/2612.38049",
+      "source": "arXiv ML",
+      "summary": "38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.568979+00:00",
+      "author": "Jakob Johnson, Tolga Tasdizen",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+      "url": "https://arxiv.org/abs/2612.38050",
+      "source": "arXiv ML",
+      "summary": "38050v1 Announce Type: new Abstract: A shallow Kolmogorov-Arnold network (KAN) with $m$ hidden nodes computes $F(x)=\\sum_{q=1}^m \\Phi_q(\\sum_{p=1}^n \\phi_{q,p}(x_p))$ Its functions can be read as a la",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.598553+00:00",
+      "author": "Marco Fronzi",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+      "url": "https://arxiv.org/abs/2612.38057",
+      "source": "arXiv ML",
+      "summary": "38057v1 Announce Type: new Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with t",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.624987+00:00",
+      "author": "Fatema Ferdous Tamanna, K. M. Merajul Arefin, Md Abdul Masud",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.QM"
+      ]
+    },
+    {
+      "title": "Understanding Transformer Training Dynamics via Decompilation",
+      "url": "https://arxiv.org/abs/2612.38070",
+      "source": "arXiv ML",
+      "summary": "38070v1 Announce Type: new Abstract: Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves bu",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.644693+00:00",
+      "author": "Michael Y. Hu",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+      "url": "https://arxiv.org/abs/2612.38073",
+      "source": "arXiv ML",
+      "summary": "38073v1 Announce Type: new Abstract: Reservoir computing requires sufficiently rich dynamics, but increasing dynamical complexity does not necessarily improve performance Quantifying task-relevant com",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.670423+00:00",
+      "author": "Yamato Sakurai, Jun Ohkubo",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "RF-SENSE: Passive RF Sensing for Dismount Localization in Occluded Environments",
+      "url": "https://arxiv.org/abs/2612.38082",
+      "source": "arXiv ML",
+      "summary": "38082v1 Announce Type: new Abstract: Sensing supports situational awareness by revealing the location and movement of personnel in mission-critical defense and security operations Electro-optical and ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.695404+00:00",
+      "author": "Shafi Ullah Khan, Madan Baduwal, Vini Chaudhary, Debashri Roy",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Self-Distillation for Multi-Objective Alignment",
+      "url": "https://arxiv.org/abs/2612.38087",
+      "source": "arXiv ML",
+      "summary": "38087v1 Announce Type: new Abstract: Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behav",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.711389+00:00",
+      "author": "Yisheng Zhong, Sijia Liu, Zhuangdi Zhu",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "The Limits of PCA for Interpreting Binary Human Preferences",
+      "url": "https://arxiv.org/abs/2612.38089",
+      "source": "arXiv ML",
+      "summary": "38089v1 Announce Type: new Abstract: Binary preference labels reveal which response won, but not why We test whether applying principal component analysis (PCA) to representation differences of two re",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.731385+00:00",
+      "author": "Carl-Leander Henneking",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "TASK: Scalable Task-Aware Training Set Selection with Kernels",
+      "url": "https://arxiv.org/abs/2612.38090",
+      "source": "arXiv ML",
+      "summary": "38090v1 Announce Type: new Abstract: Large-scale datasets often contain many redundant or noisy samples, making training data selection important We propose Task-aware Selection with Kernels (TASK), a",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.751725+00:00",
+      "author": "Youhui Ye, Liang Shi, Lanxin Xiang, Xueying Liu, Feng Guo",
+      "tags": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+      "url": "https://arxiv.org/abs/2612.38114",
+      "source": "arXiv ML",
+      "summary": "38114v1 Announce Type: new Abstract: E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term o",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.789492+00:00",
+      "author": "Keerthi Gopalakrishnan, Yiming Che, Parisa Kaghazgaran, Yokila Arora, Sushant Kumar, Kannan Achan",
+      "tags": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "Learning Gaussian Mixture Models using PSD Density Fitting",
+      "url": "https://arxiv.org/abs/2612.38154",
+      "source": "arXiv ML",
+      "summary": "38154v1 Announce Type: new Abstract: We study the problems of density evaluation and learning to sample from a mixture of $k$ Gaussian components in $d$ dimensions with unknown means and covariances, ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.809600+00:00",
+      "author": "Sitan Chen, Alkis Kalavasis",
+      "tags": [
+        "cs.LG",
+        "cs.DS",
+        "math.ST",
+        "stat.ML",
+        "stat.TH"
+      ]
+    },
+    {
+      "title": "Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision",
+      "url": "https://arxiv.org/abs/2612.38157",
+      "source": "arXiv ML",
+      "summary": "38157v1 Announce Type: new Abstract: Vision-language game agents are typically trained to predict the next action from gameplay demonstrations in a supervised fine-tuning (SFT) manner While effective ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.835581+00:00",
+      "author": "Jiahao Wu, Zhengcheng Wang, Xianliang Wang, Wei Qiu, Wentao Zhou, Zhe Ni, Hanlin Yang, Liwen Zhu, Weiming Liu, Shuai Li, Haobo Fu",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Diversity-Preserving RLVR via Information Projection",
+      "url": "https://arxiv.org/abs/2612.38168",
+      "source": "arXiv ML",
+      "summary": "38168v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generat",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.853655+00:00",
+      "author": "Yunlong Hou, Xintian Pan, Fengzhuo Zhang, Jiachun Pan, Zhichao Hou, Dirk Bergemann, Zhuoran Yang",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "url": "https://arxiv.org/abs/2612.38200",
+      "source": "arXiv ML",
+      "summary": "38200v1 Announce Type: new Abstract: Industrial sensor networks rarely produce synchronized, regularly sampled data Channels report at different rates, on events or with delays, so at any moment only ",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.877847+00:00",
+      "author": "Omer Hazan, Zohar Sorek, Matan Pagi, Shahar Rapp, Hagai Ravid",
+      "tags": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks",
+      "url": "https://arxiv.org/abs/2612.38202",
+      "source": "arXiv ML",
+      "summary": "38202v1 Announce Type: new Abstract: In this paper, we study Byzantine model-poisoning attacks in federated learning for 6G edge intelligence, where participating nodes may differ in trustworthiness A",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.905540+00:00",
+      "author": "Farhan Hamid, Nicol\\`o Michelusi",
+      "tags": [
+        "cs.LG",
+        "cs.CR",
+        "cs.GT"
+      ]
+    },
+    {
+      "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "url": "https://arxiv.org/abs/2612.38204",
+      "source": "arXiv ML",
+      "summary": "38204v1 Announce Type: new Abstract: Vision-language models (VLMs) have achieved strong performance on visual question answering (QA), yet they are ineffective at playing games directly from raw pixel",
+      "category": "research",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "fetched_at": "2026-12-24T13:19:59.926467+00:00",
+      "author": "Zhengcheng Wang, Jiahao Wu, Ka Yiu Lee, Xianliang Wang, Wenhao Yu, Xinyi Yang, Wentao Zhou, Zhe Ni, Hanlin Yang, Liwen Zhu, Weiming Liu, Stefano V. Albrecht, Yitao Liang, Haobo Fu",
+      "tags": [
+        "cs.LG"
+      ]
     }
   ]
 }

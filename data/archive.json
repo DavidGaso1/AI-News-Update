@@ -1,6 +1,281 @@
 {
-  "generated_at": "2026-12-23T13:11:40.446160+00:00",
+  "generated_at": "2026-12-24T13:20:33.128775+00:00",
   "archive": [
+    {
+      "date": "2026-12-24",
+      "total": 32,
+      "categories": {
+        "breaking": 2,
+        "research": 30,
+        "industry": 0,
+        "tools": 0
+      },
+      "articles": [
+        {
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI Blog",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "category": "breaking",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Research"
+          ]
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "OpenAI Blog",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control",
+          "category": "breaking",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "author": "",
+          "tags": [
+            "Safety and Alignment"
+          ]
+        },
+        {
+          "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+          "url": "https://arxiv.org/abs/2612.37772",
+          "source": "arXiv ML",
+          "summary": "37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty Such behaviour requires integrating information about the external world and the body's internal st",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss",
+          "tags": [
+            "cs.LG",
+            "cs.AI",
+            "q-bio.NC"
+          ]
+        },
+        {
+          "title": "When Decodable Grid States Fail to Compose",
+          "url": "https://arxiv.org/abs/2612.37803",
+          "source": "arXiv ML",
+          "summary": "37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it Models often struggle to combine operations they have learned individually We investigat",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Zhiyuan Tao",
+          "tags": [
+            "cs.LG",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+          "url": "https://arxiv.org/abs/2612.37828",
+          "source": "arXiv ML",
+          "summary": "37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows It is tempting to conclude that the algorithms coordinate by",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Rohan Pandey, Shree Murthy",
+          "tags": [
+            "cs.LG",
+            "cs.GT",
+            "cs.MA",
+            "econ.GN",
+            "q-fin.EC"
+          ]
+        },
+        {
+          "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+          "url": "https://arxiv.org/abs/2612.37870",
+          "source": "arXiv ML",
+          "summary": "37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design These problems combine continuous geometry wit",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Christophe Hatterer, Rosen Ting-Ying Yu, Faez Ahmed",
+          "tags": [
+            "cs.LG",
+            "math.OC"
+          ]
+        },
+        {
+          "title": "Neural Cellular Automata for Combinatorial Optimization",
+          "url": "https://arxiv.org/abs/2612.37874",
+          "source": "arXiv ML",
+          "summary": "37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely ",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Idriss Malek, Abdessalam Ed-dib",
+          "tags": [
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+          "url": "https://arxiv.org/abs/2612.37880",
+          "source": "arXiv ML",
+          "summary": "37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion On CompMo, a fixed one-cycle exit was fastest",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Andreas Hirnsperger, Bertram Taetz",
+          "tags": [
+            "cs.LG",
+            "cs.CV"
+          ]
+        },
+        {
+          "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+          "url": "https://arxiv.org/abs/2612.37893",
+          "source": "arXiv ML",
+          "summary": "37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge Since a DNN may n",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Anup Shakya, Abisha Thapa Magar, Somdeb Sarkhel, Deepak Venugopal",
+          "tags": [
+            "cs.LG",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+          "url": "https://arxiv.org/abs/2612.37926",
+          "source": "arXiv ML",
+          "summary": "37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling Such a representation encodes the information that downstream tasks need and",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Mats Ole Kurz, Raphael Schwinger, Sven Tomforde",
+          "tags": [
+            "cs.LG",
+            "cs.AI",
+            "cs.CV",
+            "cs.RO"
+          ]
+        },
+        {
+          "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+          "url": "https://arxiv.org/abs/2612.37934",
+          "source": "arXiv ML",
+          "summary": "37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives Sparse Mixture-of-Experts (",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Harshavardhan Adepu, Vikas Singh",
+          "tags": [
+            "cs.LG",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+          "url": "https://arxiv.org/abs/2612.37948",
+          "source": "arXiv ML",
+          "summary": "37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures Embedded frameworks like TensorFlow Lite Micro (TFLM) run quanti",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Bobby Labonite, Gonzalo Hartstein, Sepehr Tabrizchi, Arman Roohi",
+          "tags": [
+            "cs.LG",
+            "cs.AR"
+          ]
+        },
+        {
+          "title": "Higher-order Lie group solvers for protein backbone generative models",
+          "url": "https://arxiv.org/abs/2612.37989",
+          "source": "arXiv ML",
+          "summary": "37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group In Euclide",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Barbora Barancikova, Cristopher Salvi",
+          "tags": [
+            "cs.LG",
+            "q-bio.QM"
+          ]
+        },
+        {
+          "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+          "url": "https://arxiv.org/abs/2612.37991",
+          "source": "arXiv ML",
+          "summary": "37991v1 Announce Type: new Abstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model ",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Akshay Koul, Sugumar Murugesan, Xiaoyu Chu, Prithvi Sen",
+          "tags": [
+            "cs.LG",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+          "url": "https://arxiv.org/abs/2612.37997",
+          "source": "arXiv ML",
+          "summary": "37997v1 Announce Type: new Abstract: How much accuracy do tasks lose when they must use the same representation We measure this cost by comparing the best joint prediction with what each task can achi",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Zhongpai Gao",
+          "tags": [
+            "cs.LG",
+            "cs.IT",
+            "math.IT"
+          ]
+        },
+        {
+          "title": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+          "url": "https://arxiv.org/abs/2612.38014",
+          "source": "arXiv ML",
+          "summary": "38014v1 Announce Type: new Abstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time Lagrangian and constraine",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Maksim Anisimov, Matthew Wicker, Francesco Belardinelli",
+          "tags": [
+            "cs.LG",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+          "url": "https://arxiv.org/abs/2612.38049",
+          "source": "arXiv ML",
+          "summary": "38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Jakob Johnson, Tolga Tasdizen",
+          "tags": [
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+          "url": "https://arxiv.org/abs/2612.38050",
+          "source": "arXiv ML",
+          "summary": "38050v1 Announce Type: new Abstract: A shallow Kolmogorov-Arnold network (KAN) with $m$ hidden nodes computes $F(x)=\\sum_{q=1}^m \\Phi_q(\\sum_{p=1}^n \\phi_{q,p}(x_p))$ Its functions can be read as a la",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Marco Fronzi",
+          "tags": [
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+          "url": "https://arxiv.org/abs/2612.38057",
+          "source": "arXiv ML",
+          "summary": "38057v1 Announce Type: new Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with t",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Fatema Ferdous Tamanna, K. M. Merajul Arefin, Md Abdul Masud",
+          "tags": [
+            "cs.LG",
+            "cs.AI",
+            "q-bio.QM"
+          ]
+        },
+        {
+          "title": "Understanding Transformer Training Dynamics via Decompilation",
+          "url": "https://arxiv.org/abs/2612.38070",
+          "source": "arXiv ML",
+          "summary": "38070v1 Announce Type: new Abstract: Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves bu",
+          "category": "research",
+          "published_at": "2026-12-24T00:00:00-05:00",
+          "author": "Michael Y. Hu",
+          "tags": [
+            "cs.LG",
+            "cs.CL"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "total": 4,
