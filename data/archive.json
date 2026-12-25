@@ -1,6 +1,278 @@
 {
-  "generated_at": "2026-12-24T13:20:33.128775+00:00",
+  "generated_at": "2026-12-25T13:09:18.671849+00:00",
   "archive": [
+    {
+      "date": "2026-12-25",
+      "total": 30,
+      "categories": {
+        "breaking": 0,
+        "research": 28,
+        "industry": 0,
+        "tools": 2
+      },
+      "articles": [
+        {
+          "title": "(Why) Are AI Models Dishonest?",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "source": "arXiv AI/ML",
+          "summary": "37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so Prior work attributes model dishonesty to trai",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Jingyuan Cai, Balaji Padmanabhan",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "source": "arXiv AI/ML",
+          "summary": "37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work Yet current frontier benchmarks still grade them with fixed tests in frozen environments, ",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano, Naman Bhalla, Aishvarya Vishvesh Singh, Manish Shukla, Mark E. Whiting",
+          "tags": [
+            "cs.AI",
+            "cs.SE"
+          ]
+        },
+        {
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "url": "https://arxiv.org/abs/2612.37840",
+          "source": "arXiv AI/ML",
+          "summary": "37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are late",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Kemal Akman, Vanessa Schwarz",
+          "tags": [
+            "cs.AI",
+            "cs.CR"
+          ]
+        },
+        {
+          "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+          "url": "https://arxiv.org/abs/2612.37875",
+          "source": "arXiv AI/ML",
+          "summary": "37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer Computer-aided assessment encodes more: randomized parameters give one ques",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Fahad Deshmukh, Lucy Weggler",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Rethinking Abstraction in AI",
+          "url": "https://arxiv.org/abs/2612.37879",
+          "source": "arXiv AI/ML",
+          "summary": "37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important Toda",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Filip Ilievski, Zeynep G. Saribatur, Claus-Christian Carbon, Robert L. Goldstone, Pascal Hitzler",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.37882",
+          "source": "arXiv AI/ML",
+          "summary": "37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, ",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Mohammadreza Armandpour, Songfang Han, Iman Mirzadeh, Fartash Faghri, Keivan Alizadeh, Parshin Shojaee, Mohammad Hossein Sekhavat, David Harrison, Duc N. M Hoang, Minsik Cho, Mehrdad Farajtabar",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+          "url": "https://arxiv.org/abs/2612.37899",
+          "source": "arXiv AI/ML",
+          "summary": "37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning The same flexibility can let misleading examples re-anchor the mea",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Edward Y. Chang, Ethan Y. Chang",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Reveal Policies in Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.37904",
+          "source": "arXiv AI/ML",
+          "summary": "37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next We show that this reveal po",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Xingzi Xu, Karim Bouyarmane",
+          "tags": [
+            "cs.AI",
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+          "url": "https://arxiv.org/abs/2612.37911",
+          "source": "arXiv AI/ML",
+          "summary": "37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility We introduce a multi-agent LLM pipeline, S",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz",
+          "tags": [
+            "cs.AI",
+            "cs.MA",
+            "q-fin.CP",
+            "q-fin.PR"
+          ]
+        },
+        {
+          "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+          "url": "https://arxiv.org/abs/2612.37956",
+          "source": "arXiv AI/ML",
+          "summary": "37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules Mo",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Serhii Zabolotnii",
+          "tags": [
+            "cs.AI",
+            "cs.DB"
+          ]
+        },
+        {
+          "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+          "url": "https://arxiv.org/abs/2612.37982",
+          "source": "arXiv AI/ML",
+          "summary": "37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as poss",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Bofeng Cao, Ruqi Yang, Jiatong Yan, Li Lucy, Shixiao Liang, Haotian Ma",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+          "url": "https://arxiv.org/abs/2612.38007",
+          "source": "arXiv AI/ML",
+          "summary": "38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Ahmed Elmokashfi, Stefano Costanzo",
+          "tags": [
+            "cs.AI",
+            "cs.MA"
+          ]
+        },
+        {
+          "title": "Small Language Models as Autonomous Operational Agents",
+          "url": "https://arxiv.org/abs/2612.38017",
+          "source": "arXiv AI/ML",
+          "summary": "38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model We ask ",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Ahmed Elmokashfi, Usama Ahmed",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+          "url": "https://arxiv.org/abs/2612.38033",
+          "source": "arXiv AI/ML",
+          "summary": "38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task suc",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Thassilo M. Schiepanski, Yauhen Shulitski",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.HC"
+          ]
+        },
+        {
+          "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+          "url": "https://arxiv.org/abs/2612.38043",
+          "source": "arXiv AI/ML",
+          "summary": "38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical This matters for safety and security: a model",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Rishabh Patil, Nitesh Sarode, Pritish Uplavikar, Shubham Chakrawar",
+          "tags": [
+            "cs.AI",
+            "cs.CL",
+            "cs.MA"
+          ]
+        },
+        {
+          "title": "Pseudonymized entity resolution with large language models",
+          "url": "https://arxiv.org/abs/2612.38044",
+          "source": "arXiv AI/ML",
+          "summary": "38044v1 Announce Type: new Abstract: Entity resolution identifies the records in a dataset that refer to the same real-world entity Large language models (LLMs) have shown great promise for this task,",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Zhisheng Tang, Mayank Kejriwal",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+          "url": "https://arxiv.org/abs/2612.38051",
+          "source": "arXiv AI/ML",
+          "summary": "38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in scien",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Andrius Tamo\\v{s}i\\=unas",
+          "tags": [
+            "cs.AI",
+            "astro-ph.CO",
+            "astro-ph.IM",
+            "hep-th"
+          ]
+        },
+        {
+          "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+          "url": "https://arxiv.org/abs/2612.38052",
+          "source": "arXiv AI/ML",
+          "summary": "38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own depe",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Amlan Audri, Sakib Abrar Hossain, Md. Shaheenur Islam Sumon, Maqsud Hossain, Susu M. Zughaier, Muhammad E. H. Chowdhury",
+          "tags": [
+            "cs.AI",
+            "q-bio.GN"
+          ]
+        },
+        {
+          "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+          "url": "https://arxiv.org/abs/2612.38067",
+          "source": "arXiv AI/ML",
+          "summary": "38067v1 Announce Type: new Abstract: Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (gener",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Paola Rizzo, Hector Munoz Avila, David W. Aha",
+          "tags": [
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+          "url": "https://arxiv.org/abs/2612.38135",
+          "source": "arXiv AI/ML",
+          "summary": "38135v1 Announce Type: new Abstract: AI now writes formal proofs, and laboratories and single experts have proved major theorems with it What can people prove together with AI Our Goldbach is an open ",
+          "category": "research",
+          "published_at": "2026-12-25T00:00:00-05:00",
+          "author": "Our Goldbach",
+          "tags": [
+            "cs.AI",
+            "cs.LO"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "total": 32,
