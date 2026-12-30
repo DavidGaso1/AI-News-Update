@@ -1,6 +1,270 @@
 {
-  "generated_at": "2026-12-29T14:38:27.442942+00:00",
+  "generated_at": "2026-12-30T13:44:58.229709+00:00",
   "archive": [
+    {
+      "date": "2026-12-30",
+      "total": 30,
+      "categories": {
+        "breaking": 0,
+        "research": 30,
+        "industry": 0,
+        "tools": 0
+      },
+      "articles": [
+        {
+          "title": "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space",
+          "url": "https://arxiv.org/abs/2612.42266",
+          "source": "arXiv CL",
+          "summary": "42266v1 Announce Type: new Abstract: We study supervision mechanisms in implicit chain-of-thought models along three dimensions: the quantities to align (Targets), the updates to supervise directly (A",
+          "category": "research",
+          "published_at": "2026-12-30T00:00:00-05:00",
+          "author": "Zhenglin Cai, Ju Zhang",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
+          "url": "https://arxiv.org/abs/2612.42271",
+          "source": "arXiv CL",
+          "summary": "42271v1 Announce Type: new Abstract: When a language model studies its own answers, which gains carry forward We tested a path to recursive self-improvement in synthetic worlds where we could check ev",
+          "category": "research",
+          "published_at": "2026-12-30T00:00:00-05:00",
+          "author": "Lilian Xu, Bertrand Hassani",
+          "tags": [
+            "cs.CL",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check",
+          "url": "https://arxiv.org/abs/2612.42274",
+          "source": "arXiv CL",
+          "summary": "42274v1 Announce Type: new Abstract: People tell an assistant to \"send the draft we settled on\" We study what three small open language models, the most willing to ask of nine we screened, do when no ",
+          "category": "research",
+          "published_at": "2026-12-30T00:00:00-05:00",
+          "author": "Santhosh Kumar Ravindran (Microsoft Corporation, Redmond, WA, USA)",
+          "tags": [
+            "cs.CL",
+            "cs.AI",
+            "cs.HC"
+          ]
+        },
+        {
+          "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+          "url": "https://arxiv.org/abs/2612.41478",
+          "source": "arXiv CL",
+          "summary": "41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus o",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Hasini Jasthi, Chahat Raj, Anjishnu Mukherjee, Ziwei Zhu",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Compositional Gender Associations in Language Models",
+          "url": "https://arxiv.org/abs/2612.41493",
+          "source": "arXiv CL",
+          "summary": "41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined We ask whethe",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Haotian Ma",
+          "tags": [
+            "cs.CL",
+            "cs.AI"
+          ]
+        },
+        {
+          "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+          "url": "https://arxiv.org/abs/2612.41495",
+          "source": "arXiv CL",
+          "summary": "41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Rongguang Wang, Zheng Wang, Yewen Wang, Tao Sheng, Sujith Ravi, Dan Roth",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
+          "url": "https://arxiv.org/abs/2612.41526",
+          "source": "arXiv CL",
+          "summary": "41526v1 Announce Type: new Abstract: Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicit We present G",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Kourosh Shahnazari",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
+          "url": "https://arxiv.org/abs/2612.41561",
+          "source": "arXiv CL",
+          "summary": "41561v1 Announce Type: new Abstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languages It combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Sherzod Hakimov",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
+          "url": "https://arxiv.org/abs/2612.41598",
+          "source": "arXiv CL",
+          "summary": "41598v1 Announce Type: new Abstract: Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may not Demographics have been tested as predictors of this variabil",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Amir Homayounirad, Tong Wang, Catholijn M. Jonker, Luciano C. Siebert",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+          "url": "https://arxiv.org/abs/2612.41622",
+          "source": "arXiv CL",
+          "summary": "41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives s",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Nuoya Xiong, Aarti Singh",
+          "tags": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "When and Why Gating Helps Attention",
+          "url": "https://arxiv.org/abs/2612.41667",
+          "source": "arXiv CL",
+          "summary": "41667v1 Announce Type: new Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers Both mechanisms lower held-out loss, bu",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Chanuka Algama",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+          "url": "https://arxiv.org/abs/2612.41716",
+          "source": "arXiv CL",
+          "summary": "41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents However, during task execution, developers have little visibility into whether ",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Xingdi Yuan, Zhengyan Shi",
+          "tags": [
+            "cs.CL",
+            "cs.SE"
+          ]
+        },
+        {
+          "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.41789",
+          "source": "arXiv CL",
+          "summary": "41789v1 Announce Type: new Abstract: Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneo",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Chiwun Yang, Xiaoyu Li",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+          "url": "https://arxiv.org/abs/2612.41823",
+          "source": "arXiv CL",
+          "summary": "41823v1 Announce Type: new Abstract: Repeated greedy inference with a large language model need not return the same answer Dynamic batching changes the order of non-associative floating-point reductio",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Qitao Tan, KL Navaneet, Joymallya Chakraborty, Kushal Kumar, Nicolas Dormont, Abhishek Dan, Vidit Bansal",
+          "tags": [
+            "cs.CL",
+            "cs.CV",
+            "cs.LG"
+          ]
+        },
+        {
+          "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+          "url": "https://arxiv.org/abs/2612.41841",
+          "source": "arXiv CL",
+          "summary": "41841v1 Announce Type: new Abstract: Questions posed to chatbots do not always rest on accurate information When a user asks for advice based on a misleading social media post, a chatbot that treats t",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Ryuhei Miyazato, Takayuki Semitsu, Daisuke Tanaka, Hideyuki Tachibana, Hirokazu Kiyomaru, Satoshi Sekine",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+          "url": "https://arxiv.org/abs/2612.41846",
+          "source": "arXiv CL",
+          "summary": "41846v1 Announce Type: new Abstract: Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections Automatic factuality ",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Zeyu Wang, Guanghua Wang, Kuan Huang, Xiao Li",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "EAR -- Explain and Rank: a criteria-based Reinforcement Learning pipeline for GEC Feedback Comment Generation",
+          "url": "https://arxiv.org/abs/2612.41895",
+          "source": "arXiv CL",
+          "summary": "41895v1 Announce Type: new Abstract: We propose EAR -- a reinforcement learning~(RL) pipeline for generating Grammatical Error Explanations (GEE) By developing a multi-criteria, prompt-based ranking r",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Alexey Sorokin, Regina Nasyrova",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+          "url": "https://arxiv.org/abs/2612.41898",
+          "source": "arXiv CL",
+          "summary": "41898v1 Announce Type: new Abstract: In depression counselling, clients often reveal their difficulties gradually A language model may select an appropriate reply without recognising that the client's",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Jiaxiang Liu, Dixuan Zhang, Mengting Jia, Feng Guo, Wen Zhang, Yang Li, Zijie Meng, Jiayi Liu, Yusong Wang, Xijian Deng, Shangyang Li, Jiawei Du, Zuozhu Liu, Yonggui Yuan, Song Tong, Mingkun Xu",
+          "tags": [
+            "cs.CL",
+            "cs.AI",
+            "cs.HC"
+          ]
+        },
+        {
+          "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+          "url": "https://arxiv.org/abs/2612.41951",
+          "source": "arXiv CL",
+          "summary": "41951v1 Announce Type: new Abstract: A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evide",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Iffat Maab",
+          "tags": [
+            "cs.CL"
+          ]
+        },
+        {
+          "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.41959",
+          "source": "arXiv CL",
+          "summary": "41959v1 Announce Type: new Abstract: Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel However, they remain sl",
+          "category": "research",
+          "published_at": "2026-12-29T00:00:00-05:00",
+          "author": "Mingyu Cao, Liang He, Lingfei Qian, Yan Wang, Da Li, Xilu Wang, Lu Yin",
+          "tags": [
+            "cs.CL",
+            "cs.LG"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "total": 1,
